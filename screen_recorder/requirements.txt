@@ -1,0 +1,9 @@
+pyautogui>=0.9.54
+opencv-python>=4.8.0
+numpy>=1.24.0
+pyaudio>=0.2.13
+imageio>=2.33.0
+imageio-ffmpeg>=0.4.9
+Pillow>=10.0.0
+soundcard>=0.4.2
+keyboard>=0.13.5
